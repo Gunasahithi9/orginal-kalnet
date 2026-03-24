@@ -1,0 +1,7 @@
+node_modules/
+.env
+.DS_Store
+*.log
+kalnet-frontend/node_modules/
+kalnet-frontend/build/
+kalnet-frontend/.env
